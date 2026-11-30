@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 The MosaicOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources>
+    <string name="qr_share_action">QR codes</string>
+    <string name="qr_share_title">Share with QR codes</string>
+    <string name="qr_share_receiver_hint">On the other phone, open the Camera, switch to QR scan and point it at this code. When it is ready, start broadcasting. No network, no pairing, no accounts. A phone without MosaicOS needs the QourieR app.</string>
+    <string name="qr_share_default_file_name">file.bin</string>
+
+    <string name="qr_share_speed">Speed</string>
+    <string name="qr_share_preset_safe">Safe</string>
+    <string name="qr_share_preset_safe_description">One large code, replaced up to 15 times a second. For older phones, poor light, or an unsteady hand.</string>
+    <string name="qr_share_preset_balanced">Balanced</string>
+    <string name="qr_share_preset_balanced_description">Two codes, each replaced up to 30 times a second. A good default for most phones.</string>
+    <string name="qr_share_preset_turbo">Turbo</string>
+    <string name="qr_share_preset_turbo_description">Two maximum-density codes, each replaced up to 60 times a second on a 120 Hz screen. Prop both phones up, 10–15 cm apart. The receiver needs a sharp camera.</string>
+    <string name="qr_share_tip">Tip: lay both phones flat and keep them 10–20 cm apart. The receiver does not need every code, so a brief wobble only costs a moment.</string>
+    <string name="qr_share_preparing">Preparing…</string>
+    <string name="qr_share_start">Start broadcasting</string>
+
+    <string name="qr_share_code">QR code</string>
+    <!-- QR version, error correction level (a letter), bytes per code -->
+    <string name="qr_share_code_value">V%1$d-%2$s · %3$d B each</string>
+    <string name="qr_share_codes_on_screen">Codes on screen</string>
+    <string name="qr_share_code_rate">Code rate</string>
+    <string name="qr_share_code_rate_value">%1$.0f / s each (%2$.0f Hz screen)</string>
+    <string name="qr_share_peak">Peak throughput</string>
+    <string name="qr_share_best_time">Best case time</string>
+
+    <string name="qr_share_canvas_description">QR codes for the receiving phone</string>
+    <string name="qr_share_size">Size</string>
+    <string name="qr_share_size_packed">%1$s → %2$s packed</string>
+    <string name="qr_share_stream">QR</string>
+    <!-- QR version, error correction level (a letter), codes on screen, blocks in the file -->
+    <plurals name="qr_share_stream_value">
+        <item quantity="one">V%1$d-%2$s × %3$d · %4$d block</item>
+        <item quantity="other">V%1$d-%2$s × %3$d · %4$d blocks</item>
+    </plurals>
+    <string name="qr_share_display">Display</string>
+    <plurals name="qr_share_display_value">
+        <item quantity="one">%1$.0f Hz · each code held %2$d refresh</item>
+        <item quantity="other">%1$.0f Hz · each code held %2$d refreshes</item>
+    </plurals>
+    <string name="qr_share_codes_value">%1$.0f / s (%2$d so far)</string>
+    <string name="qr_share_raw_rate">Raw rate</string>
+    <string name="qr_share_buffer">Encoder buffer</string>
+    <string name="qr_share_buffer_value">%1$d ahead</string>
+    <string name="qr_share_full_pass">One full pass</string>
+    <string name="qr_share_show_details">Show details</string>
+    <string name="qr_share_hide_details">Hide details</string>
+    <string name="qr_share_stop">Stop</string>
+
+    <string name="qr_share_unknown_value" translatable="false">-</string>
+    <string name="qr_share_rate">%1$s/s</string>
+    <string name="qr_share_duration_seconds">%1$ds</string>
+    <string name="qr_share_duration_minutes_seconds">%1$dm %2$ds</string>
+
+    <string name="qr_share_error_too_large">The file is larger than %1$d MB.</string>
+    <string name="qr_share_error_open">Could not open the selected file.</string>
+    <string name="qr_share_error_empty">The file is empty.</string>
+    <string name="qr_share_error_too_large_for_preset">This file is too large for the %1$s preset. Pick a faster preset.</string>
+    <string name="qr_share_error_prepare">Could not prepare that file.</string>
+</resources>

@@ -36,6 +36,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS"/>
+    <uses-permission android:name="android.permission.SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON" />
+    <uses-permission android:name="android.permission.RESTRICT_DISPLAY_MODES" />
 
     <!-- Permission required for reading the network status -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -165,6 +167,26 @@
             android:name=".inspector.InspectorActivity"
             android:label="@string/menu_inspect"
             android:theme="@style/DocumentsTheme">
+        </activity>
+
+        <!-- Runs in its own process so that a 32 MB payload cannot exhaust the file manager's heap. -->
+        <activity
+            android:name=".qrshare.QrShareActivity"
+            android:autoRemoveFromRecents="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density"
+            android:exported="false"
+            android:label="@string/qr_share_action"
+            android:process=":com.android.documentsui.qrshare"
+            android:taskAffinity=""
+            android:theme="@style/DocumentsTheme">
+        </activity>
+
+        <!-- Camera can hand off received files after its system UID and read grant are checked. -->
+        <activity
+            android:name=".received.ReceivedFileActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode|density"
+            android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
         </activity>
 
         <!--  Preserve original launcher activity from Nougat. -->

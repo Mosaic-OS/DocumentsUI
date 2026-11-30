@@ -69,6 +69,7 @@ import com.android.documentsui.clipping.DocumentClipper;
 import com.android.documentsui.clipping.UrisSupplier;
 import com.android.documentsui.dirlist.AnimationView;
 import com.android.documentsui.peek.PeekViewManager;
+import com.android.documentsui.qrshare.QrShare;
 import com.android.documentsui.queries.SearchViewManager;
 import com.android.documentsui.roots.ProvidersAccess;
 import com.android.documentsui.services.FileOperation;
@@ -594,6 +595,11 @@ public class ActionHandler<T extends FragmentActivity & AbstractActionHandler.Co
 
         Intent chooserIntent =
                 Intent.createChooser(intent, mActivity.getResources().getText(R.string.share_via));
+        List<DocumentInfo> docs =
+                mModel.loadDocuments(selection, DocumentFilters.sharable(mFeatures));
+        if (docs.size() == 1) {
+            QrShare.addToChooser(mActivity, chooserIntent, docs.get(0));
+        }
 
         mActivity.startActivity(chooserIntent);
     }

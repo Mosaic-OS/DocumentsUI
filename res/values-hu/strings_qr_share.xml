@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 The MosaicOS Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources>
+    <string name="qr_share_action">QR-kódok</string>
+    <string name="qr_share_title">Megosztás QR-kódokkal</string>
+    <string name="qr_share_receiver_hint">A másik telefonon nyissa meg a Kamerát, váltson QR-szkennelésre, és irányítsa erre a kódra. Ha készen áll, indítsa el a sugárzást. Nem kell hálózat, párosítás vagy fiók. MosaicOS nélküli telefonra a QourieR alkalmazás telepítése szükséges.</string>
+    <string name="qr_share_default_file_name">fajl.bin</string>
+
+    <string name="qr_share_speed">Sebesség</string>
+    <string name="qr_share_preset_safe">Biztos</string>
+    <string name="qr_share_preset_safe_description">Egy nagy kód, másodpercenként legfeljebb 15 váltással. Régebbi telefonokhoz, gyenge fényhez vagy bizonytalan kézhez.</string>
+    <string name="qr_share_preset_balanced">Kiegyensúlyozott</string>
+    <string name="qr_share_preset_balanced_description">Két kód, mindkettő másodpercenként legfeljebb 30 váltással. A legtöbb telefonhoz jó választás.</string>
+    <string name="qr_share_preset_turbo">Turbó</string>
+    <string name="qr_share_preset_turbo_description">Két maximális sűrűségű kód, 120 Hz-es képernyőn mindkettő másodpercenként legfeljebb 60 váltással. Támassza meg mindkét telefont, 10–15 cm-re egymástól. A fogadónak éles képű kamera kell.</string>
+    <string name="qr_share_tip">Tipp: fektesse le mindkét telefont, és tartsa őket 10–20 cm-re egymástól. A fogadónak nem kell minden kód, így egy kis megingás csak egy pillanatba kerül.</string>
+    <string name="qr_share_preparing">Előkészítés…</string>
+    <string name="qr_share_start">Sugárzás indítása</string>
+
+    <string name="qr_share_code">QR-kód</string>
+    <string name="qr_share_code_value">V%1$d-%2$s · egyenként %3$d B</string>
+    <string name="qr_share_codes_on_screen">Kódok a képernyőn</string>
+    <string name="qr_share_code_rate">Kódváltás</string>
+    <string name="qr_share_code_rate_value">egyenként %1$.0f / s (%2$.0f Hz-es képernyő)</string>
+    <string name="qr_share_peak">Csúcssebesség</string>
+    <string name="qr_share_best_time">Legjobb esetben</string>
+
+    <string name="qr_share_canvas_description">QR-kódok a fogadó telefon számára</string>
+    <string name="qr_share_size">Méret</string>
+    <string name="qr_share_size_packed">%1$s → %2$s tömörítve</string>
+    <string name="qr_share_stream">QR</string>
+    <plurals name="qr_share_stream_value">
+        <item quantity="one">V%1$d-%2$s × %3$d · %4$d blokk</item>
+        <item quantity="other">V%1$d-%2$s × %3$d · %4$d blokk</item>
+    </plurals>
+    <string name="qr_share_display">Kijelző</string>
+    <plurals name="qr_share_display_value">
+        <item quantity="one">%1$.0f Hz · kódonként %2$d képfrissítés</item>
+        <item quantity="other">%1$.0f Hz · kódonként %2$d képfrissítés</item>
+    </plurals>
+    <string name="qr_share_codes_value">%1$.0f / s (eddig %2$d)</string>
+    <string name="qr_share_raw_rate">Nyers sebesség</string>
+    <string name="qr_share_buffer">Kódolópuffer</string>
+    <string name="qr_share_buffer_value">%1$d kód előre</string>
+    <string name="qr_share_full_pass">Egy teljes kör</string>
+    <string name="qr_share_show_details">Több részlet</string>
+    <string name="qr_share_hide_details">Kevesebb részlet</string>
+    <string name="qr_share_stop">Leállítás</string>
+
+    <string name="qr_share_rate">%1$s/s</string>
+    <string name="qr_share_duration_seconds">%1$d mp</string>
+    <string name="qr_share_duration_minutes_seconds">%1$d p %2$d mp</string>
+
+    <string name="qr_share_error_too_large">A fájl nagyobb, mint %1$d MB.</string>
+    <string name="qr_share_error_open">Nem sikerült megnyitni a kiválasztott fájlt.</string>
+    <string name="qr_share_error_empty">A fájl üres.</string>
+    <string name="qr_share_error_too_large_for_preset">Ez a fájl túl nagy a(z) %1$s beállításhoz. Válasszon gyorsabbat.</string>
+    <string name="qr_share_error_prepare">Nem sikerült előkészíteni a fájlt.</string>
+</resources>
